@@ -1,0 +1,423 @@
+2026-01-13 00:00:58 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m53s656ms).
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.controller.auth.AuthController - Inside:: login controller
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: authenticate
+2026-01-13 00:00:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.email = :email */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at 
+        from
+            pls_global.gt_user u1_0 
+        where
+            u1_0.email=?
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [two@gmail.com]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: createUserSession
+2026-01-13 00:00:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.common.UserSession
+        */insert 
+    into
+        pls_global.gt_user_session (created_at, device_name, revoked, token_version, updated_at, user_id, version) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:TIMESTAMP_UTC) <- [2026-01-12T18:30:58.574093Z]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [null]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:BOOLEAN) <- [false]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:TIMESTAMP_UTC) <- [2026-01-12T18:30:58.574098Z]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BIGINT) <- [2]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:BIGINT) <- [0]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: createRefreshToken
+2026-01-13 00:00:58 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.common.RefreshToken
+        */insert 
+    into
+        pls_global.gt_refresh_token (consumed_at, created_at, created_by_ip, created_by_ua, expires_at, replaced_by, rt_id, session_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:TIMESTAMP_UTC) <- [null]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-01-12T18:30:58.576131Z]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [0:0:0:0:0:0:0:1]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [PostmanRuntime/7.51.0]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:TIMESTAMP_UTC) <- [2026-01-19T18:30:58.575976Z]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BIGINT) <- [null]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:UUID) <- [7705ff6e-27b4-42b6-bb8f-4cdca4ff1239]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:BIGINT) <- [5]
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  com.pulse.security.util.JwtUtil - Inside:: generateAccessToken: UserId=2, SessionId=5, TokenVersion=1
+2026-01-13 00:00:58 [http-nio-8080-exec-6] INFO  c.p.controller.auth.AuthController - User:: UserData{id=2, fullName='Rajarshi 1', email='two@gmail.com', isVerified=true, isActive=true, isDisabled=false, createdAt=2026-01-12T17:00:33.750296Z, updatedAt=2026-01-12T17:00:33.750305Z}
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.s.filter.TenantResolutionFilter - Inside:: TenantResolutionFilter
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-13 00:01:02 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        t 
+    FROM
+        TenantRegistry t 
+    WHERE
+        t.tenantCode = :tenantCode 
+        AND t.status = :status */ select
+            tr1_0.id,
+            tr1_0.activated_at,
+            tr1_0.created_at,
+            tr1_0.error_message,
+            tr1_0.join_code,
+            tr1_0.status,
+            tr1_0.tenant_code,
+            tr1_0.tenant_schema,
+            tr1_0.created_by,
+            tr1_0.version 
+        from
+            pls_global.gt_tenant_registry tr1_0 
+        where
+            tr1_0.tenant_code=? 
+            and tr1_0.status=?
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [barca]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [ACTIVE]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.s.filter.TenantResolutionFilter - Inside:: TenantResolutionFilter:: schema = pls_tnt_barca_37783f3e
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.s.filter.TenantResolutionFilter - Exiting:: TenantResolutionFilter
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: token = eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzY4MjQyNjU4LCJleHAiOjE3NjgyNDI5NTgsInNlc3Npb25JZCI6IjUiLCJ0b2tlblZlcnNpb24iOiIxIiwidG9rZW5UeXBlIjoiQUNDRVNTX1RPS0VOIn0.06jlok95Wyp3tywzwrBoFpDD4XlMggyze2l-SxgWoUA
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  com.pulse.security.util.JwtUtil - Inside:: JwtUtil:: claims :: {sub=2, iat=1768242658, exp=1768242958, sessionId=5, tokenVersion=1, tokenType=ACCESS_TOKEN}
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: AccessTokenPayload = AccessTokenPayload(UserId=2, sessionId=5, tokenVersion=1)
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_tnt_barca_37783f3e
+2026-01-13 00:01:02 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        us 
+    FROM
+        UserSession us 
+    JOIN
+        
+    FETCH
+        us.user 
+    WHERE
+        us.id = :id */ select
+            us1_0.id,
+            us1_0.created_at,
+            us1_0.device_name,
+            us1_0.revoked,
+            us1_0.token_version,
+            us1_0.updated_at,
+            us1_0.user_id,
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at,
+            us1_0.version 
+        from
+            pls_global.gt_user_session us1_0 
+        join
+            pls_global.gt_user u1_0 
+                on u1_0.id=us1_0.user_id 
+        where
+            us1_0.id=?
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_tnt_barca_37783f3e
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [5]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: session = 5
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: user = 2
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: before principal
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: after principal
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter :: principal = com.pulse.security.context.AuthenticatedUser@ef53053c
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: authentication = UsernamePasswordAuthenticationToken [Principal=com.pulse.security.context.AuthenticatedUser@ef53053c, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[]]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: after securityContextHoler
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_tnt_barca_37783f3e
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_tnt_barca_37783f3e
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.s.t.impl.JoinTenantServiceImpl - Inside:: handleJoinRequest
+2026-01-13 00:01:02 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        t 
+    FROM
+        TenantRegistry t 
+    WHERE
+        t.joinCode = :joinCode */ select
+            tr1_0.id,
+            tr1_0.activated_at,
+            tr1_0.created_at,
+            tr1_0.error_message,
+            tr1_0.join_code,
+            tr1_0.status,
+            tr1_0.tenant_code,
+            tr1_0.tenant_schema,
+            tr1_0.created_by,
+            tr1_0.version 
+        from
+            pls_global.gt_tenant_registry tr1_0 
+        where
+            tr1_0.join_code=?
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [barca-2129c91a]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        j 
+    FROM
+        JoinRequest j 
+    WHERE
+        j.user.id = :globalUserId */ select
+            jr1_0.id,
+            jr1_0.created_at,
+            jr1_0.expires_at,
+            jr1_0.user_id,
+            jr1_0.version 
+        from
+            t_join_request jr1_0 
+        where
+            jr1_0.user_id=?
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [2]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u.id id 
+    FROM
+        UserTenantMap u 
+    WHERE
+        u.tenantCode = :tenantCode 
+        AND u.user.id = :userId */ select
+            utm1_0.id 
+        from
+            pls_global.gt_user_tenant_map utm1_0 
+        where
+            utm1_0.tenant_code=? 
+            and utm1_0.user_id=? 
+        fetch
+            first ? rows only
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [barca]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:BIGINT) <- [2]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:INTEGER) <- [1]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_active,
+        u1_0.is_disabled,
+        u1_0.is_verified,
+        u1_0.org_flag,
+        u1_0.password,
+        u1_0.updated_at 
+    from
+        pls_global.gt_user u1_0 
+    where
+        u1_0.id=?
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [2]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.tenant.JoinRequest
+        */insert 
+    into
+        t_join_request (created_at, expires_at, user_id, version) 
+    values
+        (?, ?, ?, ?)
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:TIMESTAMP_UTC) <- [2026-01-12T18:31:02.757786Z]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-01-13T18:31:02.757373Z]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:BIGINT) <- [2]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BIGINT) <- [0]
+2026-01-13 00:01:02 [http-nio-8080-exec-7] INFO  c.p.s.filter.TenantResolutionFilter - Inside:: TenantResolutionFilter:: finally block
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.controller.auth.AuthController - Inside:: login controller
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: authenticate
+2026-01-13 00:01:30 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.email = :email */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at 
+        from
+            pls_global.gt_user u1_0 
+        where
+            u1_0.email=?
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [three@gmail.com]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: createUserSession
+2026-01-13 00:01:30 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.common.UserSession
+        */insert 
+    into
+        pls_global.gt_user_session (created_at, device_name, revoked, token_version, updated_at, user_id, version) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:TIMESTAMP_UTC) <- [2026-01-12T18:31:30.140669Z]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [null]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:BOOLEAN) <- [false]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:TIMESTAMP_UTC) <- [2026-01-12T18:31:30.140672Z]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BIGINT) <- [3]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:BIGINT) <- [0]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: createRefreshToken
+2026-01-13 00:01:30 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.common.RefreshToken
+        */insert 
+    into
+        pls_global.gt_refresh_token (consumed_at, created_at, created_by_ip, created_by_ua, expires_at, replaced_by, rt_id, session_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:TIMESTAMP_UTC) <- [null]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-01-12T18:31:30.142584Z]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [0:0:0:0:0:0:0:1]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [PostmanRuntime/7.51.0]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:TIMESTAMP_UTC) <- [2026-01-19T18:31:30.142460Z]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BIGINT) <- [null]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:UUID) <- [fe8682b1-61c5-4cad-9500-793aff2dabf9]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:BIGINT) <- [6]
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  com.pulse.security.util.JwtUtil - Inside:: generateAccessToken: UserId=3, SessionId=6, TokenVersion=1
+2026-01-13 00:01:30 [http-nio-8080-exec-8] INFO  c.p.controller.auth.AuthController - User:: UserData{id=3, fullName='Rajarshi 3', email='three@gmail.com', isVerified=true, isActive=true, isDisabled=false, createdAt=2026-01-12T17:00:41.303310Z, updatedAt=2026-01-12T17:00:41.303320Z}
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.filter.TenantResolutionFilter - Inside:: TenantResolutionFilter
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.filter.TenantResolutionFilter - Inside:: TenantResolutionFilter:: schema = pls_tnt_barca_37783f3e
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.filter.TenantResolutionFilter - Exiting:: TenantResolutionFilter
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: token = eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIzIiwiaWF0IjoxNzY4MjQyNjkwLCJleHAiOjE3NjgyNDI5OTAsInNlc3Npb25JZCI6IjYiLCJ0b2tlblZlcnNpb24iOiIxIiwidG9rZW5UeXBlIjoiQUNDRVNTX1RPS0VOIn0.90h3BV7tszSFX_2dAIDlPDvtYUoZDlMdnQ19yvUIjW0
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  com.pulse.security.util.JwtUtil - Inside:: JwtUtil:: claims :: {sub=3, iat=1768242690, exp=1768242990, sessionId=6, tokenVersion=1, tokenType=ACCESS_TOKEN}
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: AccessTokenPayload = AccessTokenPayload(UserId=3, sessionId=6, tokenVersion=1)
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_tnt_barca_37783f3e
+2026-01-13 00:01:42 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        us 
+    FROM
+        UserSession us 
+    JOIN
+        
+    FETCH
+        us.user 
+    WHERE
+        us.id = :id */ select
+            us1_0.id,
+            us1_0.created_at,
+            us1_0.device_name,
+            us1_0.revoked,
+            us1_0.token_version,
+            us1_0.updated_at,
+            us1_0.user_id,
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at,
+            us1_0.version 
+        from
+            pls_global.gt_user_session us1_0 
+        join
+            pls_global.gt_user u1_0 
+                on u1_0.id=us1_0.user_id 
+        where
+            us1_0.id=?
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_tnt_barca_37783f3e
+2026-01-13 00:01:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [6]
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: session = 6
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: user = 3
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: before principal
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: after principal
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter :: principal = com.pulse.security.context.AuthenticatedUser@30666a2d
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: authentication = UsernamePasswordAuthenticationToken [Principal=com.pulse.security.context.AuthenticatedUser@30666a2d, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[]]
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.security.filter.JwtAuthFilter - Inside:: JwtAuthFilter:: after securityContextHoler
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.filter.TenantMembershipFilter - Inside:: TenantMembershipFilter
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_tnt_barca_37783f3e
+2026-01-13 00:01:42 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        t.id id 
+    FROM
+        TenantUser t 
+    WHERE
+        t.user.id = :userId */ select
+            tu1_0.id 
+        from
+            t_tenant_user tu1_0 
+        where
+            tu1_0.user_id=? 
+        fetch
+            first ? rows only
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_tnt_barca_37783f3e
+2026-01-13 00:01:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [3]
+2026-01-13 00:01:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [1]
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.filter.TenantMembershipFilter - Exiting:: TenantMembershipFilter
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_tnt_barca_37783f3e
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_tnt_barca_37783f3e
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.common.GetUserRolesService - Inside:: getUserRolesByGlobalUserId:: globalUserId = 3
+2026-01-13 00:01:42 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* dynamic native SQL query */ SELECT
+        urm.* 
+    FROM
+        pls_global.gt_user u,
+        t_tenant_user tu,
+        t_user_role_map urm 
+    WHERE
+        u.id = tu.user_id 
+        AND tu.id = urm.tenant_user_id 
+        AND urm.effective_end_date IS NULL 
+        AND tu.is_active = TRUE 
+        AND u.is_active = TRUE 
+        AND u.id = ?; 
+2026-01-13 00:01:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:BIGINT) <- [3]
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.t.impl.JoinTenantServiceImpl - Inside:: handleRequestAccept:: roles = {}
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.pulse.api.GlobalExceptionHandler - Inside:: handleAny
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.pulse.api.GlobalExceptionHandler - Inside:: status = 500
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.pulse.api.GlobalExceptionHandler - Inside:: error = Internal Server Error
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.pulse.api.GlobalExceptionHandler - Inside:: message = You don't have permission to perform this task
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.pulse.api.GlobalExceptionHandler - Inside:: path = /api/v1/invite/accept
+2026-01-13 00:01:42 [http-nio-8080-exec-9] INFO  c.p.s.filter.TenantResolutionFilter - Inside:: TenantResolutionFilter:: finally block
+2026-01-13 00:16:39 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m40s818ms).
+2026-01-13 00:23:28 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m48s777ms).
+2026-01-13 00:26:20 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m52s471ms).
+2026-01-13 00:32:56 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m35s531ms).
+2026-01-13 00:34:50 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m54s281ms).
+2026-01-13 00:37:21 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-13 00:37:21 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-13 00:37:21 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13 00:37:21 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-13 00:37:21 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

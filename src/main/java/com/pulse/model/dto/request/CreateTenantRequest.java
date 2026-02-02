@@ -1,0 +1,14 @@
+package com.pulse.model.dto.request;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Data;
+
+@Data
+public class CreateTenantRequest {
+
+    @NotBlank
+    private String tenantCode;
+
+    @NotBlank
+    private String tenantName;
+}

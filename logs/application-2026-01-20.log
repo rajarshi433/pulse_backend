@@ -1,0 +1,810 @@
+2026-01-20 00:44:14 [http-nio-8080-exec-8] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:44:14 [http-nio-8080-exec-8] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:44:14 [http-nio-8080-exec-8] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:44:14 [http-nio-8080-exec-8] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:44:14 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:44:14 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:44:14 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:44:14 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:14:14.322740Z]
+2026-01-20 00:44:14 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:54:24 [http-nio-8080-exec-10] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:54:24 [http-nio-8080-exec-10] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:54:24 [http-nio-8080-exec-10] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:54:24 [http-nio-8080-exec-10] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:54:24 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:54:24 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:54:24 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:54:24 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:24:24.409739Z]
+2026-01-20 00:54:24 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:58:16 [http-nio-8080-exec-1] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:58:16 [http-nio-8080-exec-1] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:58:16 [http-nio-8080-exec-1] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:58:16 [http-nio-8080-exec-1] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:58:16 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:58:16 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:58:16 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:58:16 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:28:16.662327Z]
+2026-01-20 00:58:16 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:58:22 [http-nio-8080-exec-2] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:58:22 [http-nio-8080-exec-2] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:58:22 [http-nio-8080-exec-2] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:58:22 [http-nio-8080-exec-2] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:58:22 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:58:22 [http-nio-8080-exec-2] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:58:22 [http-nio-8080-exec-2] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:58:22 [http-nio-8080-exec-2] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:28:22.217362Z]
+2026-01-20 00:58:22 [http-nio-8080-exec-2] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:58:30 [http-nio-8080-exec-3] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:58:30 [http-nio-8080-exec-3] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:58:30 [http-nio-8080-exec-3] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:58:30 [http-nio-8080-exec-3] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:58:30 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:58:30 [http-nio-8080-exec-3] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:58:30 [http-nio-8080-exec-3] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:58:30 [http-nio-8080-exec-3] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:28:30.477519Z]
+2026-01-20 00:58:30 [http-nio-8080-exec-3] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:58:35 [http-nio-8080-exec-4] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:58:35 [http-nio-8080-exec-4] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:58:35 [http-nio-8080-exec-4] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:58:35 [http-nio-8080-exec-4] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:58:35 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:58:35 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:58:35 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:58:35 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:28:35.737916Z]
+2026-01-20 00:58:35 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:58:57 [http-nio-8080-exec-5] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:58:57 [http-nio-8080-exec-5] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:58:57 [http-nio-8080-exec-5] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:58:57 [http-nio-8080-exec-5] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:58:57 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:58:57 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:58:57 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:58:57 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:28:57.754571Z]
+2026-01-20 00:58:57 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  c.p.controller.auth.AuthController - Inside:: signup controller
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: signupUser
+2026-01-20 00:59:03 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.email = :email */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at 
+        from
+            pls_global.gt_user u1_0 
+        where
+            u1_0.email=?
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        COUNT(o) 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now */ select
+            count(vo1_0.id) 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>?
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-01-19T19:29:03.571912Z]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  com.pulse.service.common.OtpService - Inside sendSignupOtp = 593599
+2026-01-20 00:59:03 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.common.VerificationOTP
+        */insert 
+    into
+        pls_global.gt_verification_otp (attempts, created_at, email, expires_at, otp, purpose, used, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [0]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-01-19T19:29:03.681211Z]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:TIMESTAMP_UTC) <- [2026-01-19T19:34:03.680168Z]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [$2a$10$G1RZrDEfIQYe48IFOeJNLuwGOm4OdN8BEjn2/y393xpuPMGPjGj2C]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:VARCHAR) <- [SIGNUP]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:BOOLEAN) <- [false]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:BIGINT) <- [8]
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  com.pulse.service.common.OtpService - Inside:: sendSignupOtp:: Before calling SendOtpEmail
+2026-01-20 00:59:03 [http-nio-8080-exec-7] INFO  c.pulse.service.common.EmailService - Inside sendOtpEmail:: to = rajarshimanna2000@gmail.com
+2026-01-20 00:59:30 [http-nio-8080-exec-8] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:59:30 [http-nio-8080-exec-8] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:59:30 [http-nio-8080-exec-8] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:59:30 [http-nio-8080-exec-8] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:59:30 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:29:30.719101Z]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.email = :email */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at 
+        from
+            pls_global.gt_user u1_0 
+        where
+            u1_0.email=?
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* update
+        
+    for
+        com.pulse.model.entity.common.VerificationOTP */update pls_global.gt_verification_otp 
+    set
+        attempts=?,
+        email=?,
+        expires_at=?,
+        otp=?,
+        purpose=?,
+        used=?,
+        user_id=? 
+    where
+        id=?
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [0]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:34:03.680168Z]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [$2a$10$G1RZrDEfIQYe48IFOeJNLuwGOm4OdN8BEjn2/y393xpuPMGPjGj2C]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [SIGNUP]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BOOLEAN) <- [true]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:BIGINT) <- [8]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:BIGINT) <- [28]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    /* update
+        
+    for
+        com.pulse.model.entity.common.User */update pls_global.gt_user 
+    set
+        email=?,
+        full_name=?,
+        is_active=?,
+        is_disabled=?,
+        is_verified=?,
+        org_flag=?,
+        password=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [Raj M]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:BOOLEAN) <- [true]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BOOLEAN) <- [false]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:BOOLEAN) <- [true]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BOOLEAN) <- [false]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:VARCHAR) <- [$2a$10$pqqaUkyGny4XxAVvzvRw3eWo38Z.uHGHUrtDwm42fqkL.0M9VRgr6]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:TIMESTAMP_UTC) <- [2026-01-19T19:29:30.839411Z]
+2026-01-20 00:59:30 [http-nio-8080-exec-8] TRACE org.hibernate.orm.jdbc.bind - binding parameter (9:BIGINT) <- [8]
+2026-01-20 00:59:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:59:42 [http-nio-8080-exec-9] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:59:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:59:42 [http-nio-8080-exec-9] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:59:42 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:59:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:59:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:29:42.237741Z]
+2026-01-20 00:59:42 [http-nio-8080-exec-9] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 00:59:54 [http-nio-8080-exec-10] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 00:59:54 [http-nio-8080-exec-10] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 00:59:54 [http-nio-8080-exec-10] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 00:59:54 [http-nio-8080-exec-10] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 00:59:54 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 00:59:54 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [rajarshimanna2000@gmail.com]
+2026-01-20 00:59:54 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 00:59:54 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:29:54.316638Z]
+2026-01-20 00:59:54 [http-nio-8080-exec-10] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  c.p.controller.auth.AuthController - Inside:: signup controller
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  c.p.s.auth.Impl.AuthServiceImpl - Inside:: AuthServiceImpl:: signupUser
+2026-01-20 01:00:02 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.email = :email */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at 
+        from
+            pls_global.gt_user u1_0 
+        where
+            u1_0.email=?
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.common.User
+        */insert 
+    into
+        pls_global.gt_user (created_at, email, full_name, is_active, is_disabled, is_verified, org_flag, password, updated_at) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:TIMESTAMP_UTC) <- [2026-01-19T19:30:02.532136Z]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [qqi]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BOOLEAN) <- [true]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:BOOLEAN) <- [false]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BOOLEAN) <- [false]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:BOOLEAN) <- [false]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:VARCHAR) <- [$2a$10$/bNJAjtgtflc.oQj6EUOUO7kFiTvkHniVsPeS.Capm3JiVwPq6ClO]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (9:TIMESTAMP_UTC) <- [2026-01-19T19:30:02.532147Z]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        COUNT(o) 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now */ select
+            count(vo1_0.id) 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>?
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-01-19T19:30:02.535530Z]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  com.pulse.service.common.OtpService - Inside sendSignupOtp = 804905
+2026-01-20 01:00:02 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    /* insert 
+    for
+        com.pulse.model.entity.common.VerificationOTP
+        */insert 
+    into
+        pls_global.gt_verification_otp (attempts, created_at, email, expires_at, otp, purpose, used, user_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [0]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-01-19T19:30:02.604809Z]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:TIMESTAMP_UTC) <- [2026-01-19T19:35:02.604671Z]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [$2a$10$tJCH7f67QxBCDi4GRF3OIurZeHAQi54uUI5hXVABD8bM1SK0lnkKq]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:VARCHAR) <- [SIGNUP]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:BOOLEAN) <- [false]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:BIGINT) <- [12]
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  com.pulse.service.common.OtpService - Inside:: sendSignupOtp:: Before calling SendOtpEmail
+2026-01-20 01:00:02 [http-nio-8080-exec-1] INFO  c.pulse.service.common.EmailService - Inside sendOtpEmail:: to = xaxov70332@dretnar.com
+2026-01-20 01:00:38 [http-nio-8080-exec-4] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 01:00:38 [http-nio-8080-exec-4] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 01:00:38 [http-nio-8080-exec-4] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 01:00:38 [http-nio-8080-exec-4] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 01:00:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:30:38.216228Z]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        u 
+    FROM
+        User u 
+    WHERE
+        u.email = :email */ select
+            u1_0.id,
+            u1_0.created_at,
+            u1_0.email,
+            u1_0.full_name,
+            u1_0.is_active,
+            u1_0.is_disabled,
+            u1_0.is_verified,
+            u1_0.org_flag,
+            u1_0.password,
+            u1_0.updated_at 
+        from
+            pls_global.gt_user u1_0 
+        where
+            u1_0.email=?
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* update
+        
+    for
+        com.pulse.model.entity.common.VerificationOTP */update pls_global.gt_verification_otp 
+    set
+        attempts=?,
+        email=?,
+        expires_at=?,
+        otp=?,
+        purpose=?,
+        used=?,
+        user_id=? 
+    where
+        id=?
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [0]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:35:02.604671Z]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [$2a$10$tJCH7f67QxBCDi4GRF3OIurZeHAQi54uUI5hXVABD8bM1SK0lnkKq]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [SIGNUP]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BOOLEAN) <- [true]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:BIGINT) <- [12]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:BIGINT) <- [29]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    /* update
+        
+    for
+        com.pulse.model.entity.common.User */update pls_global.gt_user 
+    set
+        email=?,
+        full_name=?,
+        is_active=?,
+        is_disabled=?,
+        is_verified=?,
+        org_flag=?,
+        password=?,
+        updated_at=? 
+    where
+        id=?
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [qqi]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:BOOLEAN) <- [true]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:BOOLEAN) <- [false]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (5:BOOLEAN) <- [true]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (6:BOOLEAN) <- [false]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (7:VARCHAR) <- [$2a$10$/bNJAjtgtflc.oQj6EUOUO7kFiTvkHniVsPeS.Capm3JiVwPq6ClO]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (8:TIMESTAMP_UTC) <- [2026-01-19T19:30:38.334585Z]
+2026-01-20 01:00:38 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (9:BIGINT) <- [12]
+2026-01-20 01:00:56 [http-nio-8080-exec-5] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: method resolveCurrentTenantIdentifier()
+2026-01-20 01:00:56 [http-nio-8080-exec-5] INFO  c.p.m.r.CurrentTenantIdentifierResolverImpl - Inside:: CurrentTenantIdentifierResolverImpl:: schema :: pls_global
+2026-01-20 01:00:56 [http-nio-8080-exec-5] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Inside:: SchemaMultiTenantConnectionProvider :: method getConnection()
+2026-01-20 01:00:56 [http-nio-8080-exec-5] INFO  c.p.m.c.SchemaMultiTenantConnectionProvider - Switching JDBC schema to pls_global
+2026-01-20 01:00:56 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    /* SELECT
+        o 
+    FROM
+        VerificationOTP o 
+    WHERE
+        o.email = :email 
+        AND o.purpose = :purpose 
+        AND o.used = FALSE 
+        AND o.expiresAt > :now 
+    ORDER BY
+        o.createdAt DESC */ select
+            vo1_0.id,
+            vo1_0.attempts,
+            vo1_0.created_at,
+            vo1_0.email,
+            vo1_0.expires_at,
+            vo1_0.otp,
+            vo1_0.purpose,
+            vo1_0.used,
+            vo1_0.user_id 
+        from
+            pls_global.gt_verification_otp vo1_0 
+        where
+            vo1_0.email=? 
+            and vo1_0.purpose=? 
+            and vo1_0.used=false 
+            and vo1_0.expires_at>? 
+        order by
+            vo1_0.created_at desc 
+        fetch
+            first ? rows only
+2026-01-20 01:00:56 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [xaxov70332@dretnar.com]
+2026-01-20 01:00:56 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [SIGNUP]
+2026-01-20 01:00:56 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:TIMESTAMP_UTC) <- [2026-01-19T19:30:56.311568Z]
+2026-01-20 01:00:56 [http-nio-8080-exec-5] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:INTEGER) <- [1]
+2026-01-20 01:59:18 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55m39s604ms).
+2026-01-20 03:10:57 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h11m39s368ms).
+2026-01-20 04:11:54 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27s93ms).
+2026-01-20 05:00:37 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m12s456ms).
+2026-01-20 05:13:21 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m44s704ms).
+2026-01-20 05:23:38 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m17s31ms).
+2026-01-20 06:14:07 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m58s458ms).
+2026-01-20 06:27:50 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m13s30ms).
+2026-01-20 07:14:52 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=47m2s487ms).
+2026-01-20 08:03:16 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=47m53s445ms).
+2026-01-20 08:16:19 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m3s713ms).
+2026-01-20 09:04:58 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m38s398ms).
+2026-01-20 09:17:17 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m18s657ms).
+2026-01-20 09:51:25 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=34m8s732ms).
+2026-01-20 10:18:14 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m48s398ms).
+2026-01-20 10:49:52 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=31m38s110ms).
+2026-01-20 11:13:19 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=22m56s9ms).
+2026-01-20 11:18:57 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m50s671ms).
+2026-01-20 12:19:54 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27s155ms).
+2026-01-20 12:50:37 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m12s459ms).
+2026-01-20 13:21:00 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=29m13s790ms).
+2026-01-20 14:21:57 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27s4ms).
+2026-01-20 14:37:51 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m53s993ms).
+2026-01-20 14:40:52 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m1s672ms).
+2026-01-20 15:22:55 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=42m2s130ms).
+2026-01-20 16:14:48 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51m23s280ms).
+2026-01-20 16:24:22 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m34s694ms).
+2026-01-20 17:14:56 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=50m33s337ms).
+2026-01-20 17:25:21 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m24s705ms).
+2026-01-20 18:00:30 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=35m9s732ms).
+2026-01-20 18:26:19 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m48s409ms).
+2026-01-20 19:00:34 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=34m15s726ms).
+2026-01-20 19:27:17 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m42s450ms).
+2026-01-20 19:45:03 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m46s36ms).
+2026-01-20 20:28:15 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=43m12s119ms).
+2026-01-20 20:31:24 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m9s220ms).
+2026-01-20 22:44:26 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m28s286ms).
+2026-01-20 23:36:32 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m5s241ms).
+2026-01-20 23:44:00 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m28s747ms).
+2026-01-20 23:48:53 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m22s340ms).
